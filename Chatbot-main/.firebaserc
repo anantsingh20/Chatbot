@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "netflixgpt-56572",
+    "production": "netflixgpt-56572"
+  },
+  "targets": {},
+  "etags": {}
+}
